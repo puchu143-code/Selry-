@@ -1,0 +1,6 @@
+{
+  "name": "Attendance & Salary",
+  "description": "Professional Attendance and Salary Management application with custom salary cycles, advances and automated deduction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
